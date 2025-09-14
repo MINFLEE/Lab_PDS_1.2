@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest_PDS_1.2.cpp
+C:\Users\Max\source\repos\Lab_PDS_1.2\Lab_PDS_1.2\Lab_PDS_1.2.cpp(6,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "/UnitTest_PDS_1.2.cpp")
+  
+     Создается библиотека C:\Users\Max\source\repos\Lab_PDS_1.2\x64\Debug\UnitTest_PDS_1.2.lib и объект C:\Users\Max\source\repos\Lab_PDS_1.2\x64\Debug\UnitTest_PDS_1.2.exp
+  UnitTest_PDS_1.2.vcxproj -> C:\Users\Max\source\repos\Lab_PDS_1.2\x64\Debug\UnitTest_PDS_1.2.dll
